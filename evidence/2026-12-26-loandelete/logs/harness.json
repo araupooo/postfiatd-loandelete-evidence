@@ -1,0 +1,259 @@
+{
+  "cases": [
+    {
+      "case": "tx_format_type81_delegatable_required_loanid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "loan_object_lt_loan_0x0089",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "feature_deps_all_on_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "feature_lending_off_disabled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "feature_single_asset_vault_off_disabled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "feature_mpt_off_disabled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_none_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_canonical_universal_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_inner_batch_universal_mask_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_specific_bit_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_low_bit_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_universal_plus_specific_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_zero_loan_id_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_nonzero_loan_id_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_max_loan_id_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "fee_no_signers_base",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "fee_one_signer_double",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "fee_three_signers_quadruple",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_missing_loan_no_entry",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_one_payment_remaining_obligations",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_many_payments_remaining_obligations",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_paid_off_owner_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_paid_off_borrower_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_owner_and_borrower_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_neither_owner_nor_borrower_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_missing_broker_internal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_missing_loan_before_obligations",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_obligations_before_missing_broker",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_obligations_before_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_missing_broker_before_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_success_tes_success",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_missing_loan_bad_ledger",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_missing_borrower_account_bad_ledger",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_missing_broker_bad_ledger",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_missing_vault_bad_ledger",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_order_loan_before_borrower",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_order_borrower_before_broker",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_order_broker_before_vault",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_order_vault_before_dir_remove",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_broker_dir_remove_fail",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_borrower_dir_remove_fail_after_broker_dir",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_order_broker_dir_before_borrower_dir",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_success_counts_decrement_both",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_last_loan_debt_forgiven",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_last_loan_zero_debt_unchanged",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_not_last_loan_debt_kept",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_counts_decrement_from_higher",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_broker_count_distinct_from_pseudo",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_debt_forgiveness_assert_rounds_zero",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_success_tes_success",
+      "detail": "ok",
+      "pass": true
+    }
+  ],
+  "digest": "4be1271cc05e04cf2eb47d38adf29c2398030ce327bd7f50bdcd64828b5e9b4c",
+  "overall_pass": true,
+  "passed": 50,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "total": 50
+}
